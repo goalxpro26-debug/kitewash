@@ -1,0 +1,47 @@
+expected bot scores: {"1":840,"2":887,"3":833,"4":835,"5":786,"6":828,"7":782,"8":776,"9":776,"10":775,"11":732,"12":825}
+CONSOLE-ERROR: Failed to load resource: the server responded with a status of 404 (File not found)
+CONSOLE-ERROR: Failed to load resource: the server responded with a status of 404 (File not found)
+title: {"screen":"title","level":"0","endless":"0","wave":"0","score":"0","delivered":"0","threshold":"0","time":"0","paused":"0","muted":"0","auto":"0","mission":"","brief":"","worn":"","vats":"","loaded":"0","dyed":"0","wasted":"0","dips":"0","blocked":"0","kitefree":"0","selvat":"1","over":"0","won":"0","stars":"0","missionok":"0","ovl":"0","endp":"-","dbg":""}
+unlocked all levels
+CONSOLE-ERROR: The Cross-Origin-Opener-Policy header has been ignored, because the URL's origin was untrustworthy. It was defined either in the final response or a redirect. Please deliver the response using the HTT
+CONSOLE-ERROR: Framing 'https://www.google.com/' violates the following report-only Content Security Policy directive: "frame-ancestors 'self'". The violation has been logged, but no further action has been taken.
+
+L1 started: dist=undefined time=56 mission=Finish with no wasted dips gate=undefined
+L1 WIN: score=841 (expected 840, within 5%) stars=3 missionok=1 dyed=3 wasted=0 time=54
+L2 started: dist=undefined time=54 mission=Every color exact gate=undefined
+L2 WIN: score=890 (expected 887, within 5%) stars=3 missionok=1 dyed=6 wasted=0 time=52
+CONSOLE-ERROR: Failed to load resource: net::ERR_EMPTY_RESPONSE
+L3 started: dist=undefined time=51 mission=Score 624 or more gate=undefined
+L3 WIN: score=838 (expected 833, within 5%) stars=3 missionok=1 dyed=9 wasted=0 time=48
+L4 started: dist=undefined time=49 mission=Finish with no wasted dips gate=undefined
+L4 WIN: score=839 (expected 835, within 5%) stars=3 missionok=1 dyed=6 wasted=0 time=47
+L5 started: dist=undefined time=46 mission=Every color exact gate=undefined
+L5 WIN: score=789 (expected 786, within 5%) stars=3 missionok=1 dyed=4 wasted=0 time=44
+L6 started: dist=undefined time=44 mission=Score 621 or more gate=undefined
+L6 WIN: score=835 (expected 828, within 5%) stars=3 missionok=1 dyed=10 wasted=0 time=41
+L7 started: dist=undefined time=41 mission=Finish with no wasted dips gate=undefined
+L7 WIN: score=787 (expected 782, within 5%) stars=3 missionok=1 dyed=6 wasted=0 time=39
+L8 started: dist=undefined time=39 mission=Every color exact gate=undefined
+L8 LOSE: score=0 (expected 776, OFF) stars=0 missionok=0 dyed=7 wasted=0 time=0
+L9 started: dist=undefined time=36 mission=Score 582 or more gate=undefined
+L9 WIN: score=783 (expected 776, within 5%) stars=3 missionok=1 dyed=8 wasted=0 time=33
+L10 started: dist=undefined time=34 mission=Finish with no wasted dips gate=undefined
+L10 WIN: score=782 (expected 775, within 5%) stars=3 missionok=1 dyed=8 wasted=0 time=31
+L11 started: dist=undefined time=32 mission=Every color exact gate=undefined
+L11 WIN: score=735 (expected 732, within 5%) stars=3 missionok=1 dyed=3 wasted=0 time=30
+L12 started: dist=undefined time=31 mission=Score 618 or more gate=undefined
+L12 WIN: score=832 (expected 825, within 5%) stars=3 missionok=1 dyed=6 wasted=0 time=28
+
+SWEEP: 11/12 levels won by autoplay, 11/12 scores within 5% of solver
+L1 WIN  score=841 expected=840 stars=3 missionok=true dyed=3 wasted=0 time_left=54
+L2 WIN  score=890 expected=887 stars=3 missionok=true dyed=6 wasted=0 time_left=52
+L3 WIN  score=838 expected=833 stars=3 missionok=true dyed=9 wasted=0 time_left=48
+L4 WIN  score=839 expected=835 stars=3 missionok=true dyed=6 wasted=0 time_left=47
+L5 WIN  score=789 expected=786 stars=3 missionok=true dyed=4 wasted=0 time_left=44
+L6 WIN  score=835 expected=828 stars=3 missionok=true dyed=10 wasted=0 time_left=41
+L7 WIN  score=787 expected=782 stars=3 missionok=true dyed=6 wasted=0 time_left=39
+L8 LOSE score=0 expected=776 stars=0 missionok=false dyed=7 wasted=0 time_left=0
+L9 WIN  score=783 expected=776 stars=3 missionok=true dyed=8 wasted=0 time_left=33
+L10 WIN  score=782 expected=775 stars=3 missionok=true dyed=8 wasted=0 time_left=31
+L11 WIN  score=735 expected=732 stars=3 missionok=true dyed=3 wasted=0 time_left=30
+L12 WIN  score=832 expected=825 stars=3 missionok=true dyed=6 wasted=0 time_left=28

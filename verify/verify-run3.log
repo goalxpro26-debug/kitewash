@@ -1,0 +1,18 @@
+FAIL  page loads, title state reported  [{}]
+PASS  canvas non-blank (title screenshot, distinct colors)  [distinct=404]
+FAIL  GD SDK present (window.gdsdk object)  [{"gdsdk":"undefined","gdOptions":"undefined","gameId":null,"gdDefold":"undefined","gdDefoldOnEvent":null}]
+FAIL  GD_OPTIONS gameId is PLACEHOLDER  [gameId=null]
+FAIL  GD_DEFOLD.onEvent present  [{"gdsdk":"undefined","gdOptions":"undefined","gameId":null,"gdDefold":"undefined","gdDefoldOnEvent":null}]
+FAIL  SDK_READY in console logs  [logs=]
+FAIL  HOW TO PLAY opens overlay (screen stays title)  [{}]
+FAIL  GOT IT closes how-to overlay  [{}]
+FAIL  U unlock accepted on title  [{}]
+VERIFY CRASH: page.title: Target page, context or browser has been closed
+    at state (/home/hatch/workspace/defold/projects/kitewash/verify/verify.js:99:28)
+    at waitState (/home/hatch/workspace/defold/projects/kitewash/verify/verify.js:120:21)
+    at async tapKeyExpect (/home/hatch/workspace/defold/projects/kitewash/verify/verify.js:111:15)
+    at async ensureBotOff (/home/hatch/workspace/defold/projects/kitewash/verify/verify.js:138:10)
+    at async startLevel (/home/hatch/workspace/defold/projects/kitewash/verify/verify.js:232:11)
+    at async /home/hatch/workspace/defold/projects/kitewash/verify/verify.js:371:7 {
+  log: []
+}
