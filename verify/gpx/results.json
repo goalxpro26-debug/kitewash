@@ -1,0 +1,297 @@
+[
+  {
+    "name": "page loads, title state reported",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"threshold\":\"0\",\"time\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"brief\":\"\",\"worn\":\"\",\"vats\":\"\",\"loaded\":\"0\",\"dyed\":\"0\",\"wasted\":\"0\",\"dips\":\"0\",\"blocked\":\"0\",\"kitefree\":\"0\",\"selvat\":\"1\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"\"}"
+  },
+  {
+    "name": "canvas non-blank (title screenshot, distinct colors)",
+    "ok": true,
+    "detail": "distinct=1150"
+  },
+  {
+    "name": "GamePix SDK loads (window.GamePix object)",
+    "ok": true,
+    "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\"}"
+  },
+  {
+    "name": "GamePix lifecycle/ads/events API present",
+    "ok": true,
+    "detail": "{\"obj\":\"object\",\"lifecycle\":\"function\",\"ads\":\"function\",\"events\":\"function\"}"
+  },
+  {
+    "name": "GamePix loaded() reported from Lua at title",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "no GameDistribution residue in page (GD_OPTIONS/gdsdk absent)",
+    "ok": true,
+    "detail": "{\"gdOptions\":\"undefined\",\"gdsdk\":\"undefined\"}"
+  },
+  {
+    "name": "HOW TO PLAY opens overlay (screen stays title)",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"threshold\":\"0\",\"time\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"brief\":\"\",\"worn\":\"\",\"vats\":\"\",\"loaded\":\"0\",\"dyed\":\"0\",\"wasted\":\"0\",\"dips\":\"0\",\"blocked\":\"0\",\"kitefree\":\"0\",\"selvat\":\"1\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:4,ovl:false\"}"
+  },
+  {
+    "name": "GOT IT closes how-to overlay",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"0\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"threshold\":\"0\",\"time\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"\",\"brief\":\"\",\"worn\":\"\",\"vats\":\"\",\"loaded\":\"0\",\"dyed\":\"0\",\"wasted\":\"0\",\"dips\":\"0\",\"blocked\":\"0\",\"kitefree\":\"0\",\"selvat\":\"1\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:6,ovl:true\"}"
+  },
+  {
+    "name": "PLAY starts level 1",
+    "ok": true,
+    "detail": "level=1"
+  },
+  {
+    "name": "pre-roll interstitial pauses then resumes",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "GamePix gameStart() reported from Lua on level start",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "level 1 loads (L1 Amina, 60s, 2 brief colors, 15 dye)",
+    "ok": true,
+    "detail": "level=1 time=58 brief=03010 dips=15 threshold=520 mission=Finish with no wasted dips"
+  },
+  {
+    "name": "timer ticks down (game time tracks wall time)",
+    "ok": true,
+    "detail": "time 58 -> 51"
+  },
+  {
+    "name": "R restarts level 1 (timer and dye reset)",
+    "ok": true,
+    "detail": "pre time=51 dyed=0 -> time=57 dyed=0"
+  },
+  {
+    "name": "DELIVER below threshold loses (client walks away)",
+    "ok": true,
+    "detail": "screen=lose delivered=145 threshold=520"
+  },
+  {
+    "name": "TRY AGAIN restarts level 1 (timer and dye reset)",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"threshold\":\"520\",\"time\":\"57\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Finish with no wasted dips\",\"brief\":\"03010\",\"worn\":\"00000\",\"vats\":\"123\",\"loaded\":\"0\",\"dyed\":\"0\",\"wasted\":\"0\",\"dips\":\"15\",\"blocked\":\"0\",\"kitefree\":\"1\",\"selvat\":\"1\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:56,ovl:true\"}"
+  },
+  {
+    "name": "load: garment loads into vat 1 (loaded=1)",
+    "ok": true,
+    "detail": "loaded=1 dbg=load:true:nil"
+  },
+  {
+    "name": "dip recolors the loaded garment (dyed=1, dips 14, wasted=1 wrong color)",
+    "ok": true,
+    "detail": "dyed=1 dips=14 wasted=1 loaded=0"
+  },
+  {
+    "name": "vat color dot sets vat 1 to saffron (vats=3xx)",
+    "ok": true,
+    "detail": "vats=323 dbg=setcolor:true:nil"
+  },
+  {
+    "name": "re-dip: garment loads again into vat 1 (loaded=1)",
+    "ok": true,
+    "detail": "loaded=1 dbg=load:true:nil"
+  },
+  {
+    "name": "re-dip to the right color (dyed=2, dips 13, wasted still 1)",
+    "ok": true,
+    "detail": "dyed=2 dips=13 wasted=1"
+  },
+  {
+    "name": "U unlock accepted on title",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"threshold\":\"520\",\"time\":\"33\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Finish with no wasted dips\",\"brief\":\"03010\",\"worn\":\"00000\",\"vats\":\"323\",\"loaded\":\"0\",\"dyed\":\"2\",\"wasted\":\"1\",\"dips\":\"13\",\"blocked\":\"0\",\"kitefree\":\"1\",\"selvat\":\"1\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "autoplay turns on",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"700\",\"delivered\":\"842\",\"threshold\":\"520\",\"time\":\"55\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"1\",\"mission\":\"Finish with no wasted dips\",\"brief\":\"03010\",\"worn\":\"23112\",\"vats\":\"123\",\"loaded\":\"0\",\"dyed\":\"3\",\"wasted\":\"0\",\"dips\":\"12\",\"blocked\":\"0\",\"kitefree\":\"1\",\"selvat\":\"1\",\"over\":\"1\",\"won\":\"1\",\"stars\":\"3\",\"missionok\":\"1\",\"ovl\":\"0\",\"endp\":\"win\",\"dbg\":\"end_level:true,over_before:false\"}"
+  },
+  {
+    "name": "autoplay wins L1 (no-waste mission)",
+    "ok": true,
+    "detail": "screen=win delivered=842 stars=3 missionok=1 dyed=3 wasted=0 time=55"
+  },
+  {
+    "name": "L1 bot wears all 5 slots and matches the brief colors",
+    "ok": true,
+    "detail": "worn=23112 brief=03010 dyed=3"
+  },
+  {
+    "name": "win panel LEVELS opens level select",
+    "ok": true,
+    "detail": "{\"screen\":\"levels\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"700\",\"delivered\":\"842\",\"threshold\":\"520\",\"time\":\"55\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Finish with no wasted dips\",\"brief\":\"03010\",\"worn\":\"23112\",\"vats\":\"123\",\"loaded\":\"0\",\"dyed\":\"3\",\"wasted\":\"0\",\"dips\":\"12\",\"blocked\":\"0\",\"kitefree\":\"1\",\"selvat\":\"1\",\"over\":\"1\",\"won\":\"1\",\"stars\":\"3\",\"missionok\":\"1\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:53,ovl:true\"}"
+  },
+  {
+    "name": "NEXT LEVEL / save unlock: level 2 loads after L1 win",
+    "ok": true,
+    "detail": "level=2 mission=Every color exact"
+  },
+  {
+    "name": "U unlock: level 5 loads and plays",
+    "ok": true,
+    "detail": "level=5 mission=Every color exact brief=34501"
+  },
+  {
+    "name": "level 5 won by autoplay (exact mission)",
+    "ok": true,
+    "detail": "screen=win delivered=787 missionok=1 stars=3 worn=34541 brief=34501"
+  },
+  {
+    "name": "NEXT LEVEL starts level 6",
+    "ok": true,
+    "detail": "level=6"
+  },
+  {
+    "name": "level-complete interstitial pauses then resumes (L5->L6)",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "U unlock: level 12 loads and plays",
+    "ok": true,
+    "detail": "level=12 mission=Score 618 or more brief=32451"
+  },
+  {
+    "name": "level 12 won by autoplay (score mission)",
+    "ok": true,
+    "detail": "screen=win delivered=832 missionok=1 stars=3"
+  },
+  {
+    "name": "level 7 loads with one vat blocked (Kite Master)",
+    "ok": true,
+    "detail": "level=7 blocked=1 kitefree=0 brief=43251"
+  },
+  {
+    "name": "blocked vat refuses a load (Kite Master tail)",
+    "ok": true,
+    "detail": "dbg=load:false:blocked loaded=0"
+  },
+  {
+    "name": "Kite Master frees the vat after ~20s (blocked=0, kitefree=1)",
+    "ok": true,
+    "detail": "blocked=0 kitefree=1 time=24"
+  },
+  {
+    "name": "level 7 won by autoplay after the vat frees",
+    "ok": true,
+    "detail": "screen=win delivered=747 missionok=1 stars=3"
+  },
+  {
+    "name": "level 1 reloads for the patience test",
+    "ok": true,
+    "detail": "level=1 time=57"
+  },
+  {
+    "name": "patience expiry loses the level (client walks away)",
+    "ok": true,
+    "detail": "screen=lose time=0"
+  },
+  {
+    "name": "back to title after patience test",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"threshold\":\"520\",\"time\":\"0\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Finish with no wasted dips\",\"brief\":\"03010\",\"worn\":\"00000\",\"vats\":\"123\",\"loaded\":\"0\",\"dyed\":\"0\",\"wasted\":\"0\",\"dips\":\"15\",\"blocked\":\"0\",\"kitefree\":\"1\",\"selvat\":\"1\",\"over\":\"1\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:13,ovl:false\"}"
+  },
+  {
+    "name": "PLAY starts a level from title",
+    "ok": true,
+    "detail": "level=12"
+  },
+  {
+    "name": "pause key pauses in play",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"threshold\":\"511\",\"time\":\"31\",\"paused\":\"1\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Score 618 or more\",\"brief\":\"32451\",\"worn\":\"00000\",\"vats\":\"123\",\"loaded\":\"0\",\"dyed\":\"0\",\"wasted\":\"0\",\"dips\":\"12\",\"blocked\":\"3\",\"kitefree\":\"0\",\"selvat\":\"1\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "timer freezes while paused",
+    "ok": true,
+    "detail": "time 31 -> 31 after 4s paused"
+  },
+  {
+    "name": "pause key resumes in play",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"threshold\":\"511\",\"time\":\"29\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Score 618 or more\",\"brief\":\"32451\",\"worn\":\"00000\",\"vats\":\"123\",\"loaded\":\"0\",\"dyed\":\"0\",\"wasted\":\"0\",\"dips\":\"12\",\"blocked\":\"3\",\"kitefree\":\"0\",\"selvat\":\"1\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "mute toggle flips muted state on title",
+    "ok": true,
+    "detail": "muted 0 -> 1"
+  },
+  {
+    "name": "autoplay off before endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"12\",\"endless\":\"0\",\"wave\":\"0\",\"score\":\"0\",\"delivered\":\"0\",\"threshold\":\"511\",\"time\":\"28\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Score 618 or more\",\"brief\":\"32451\",\"worn\":\"00000\",\"vats\":\"123\",\"loaded\":\"0\",\"dyed\":\"0\",\"wasted\":\"0\",\"dips\":\"12\",\"blocked\":\"3\",\"kitefree\":\"0\",\"selvat\":\"1\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "endless mode starts",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"1\",\"score\":\"0\",\"delivered\":\"0\",\"threshold\":\"520\",\"time\":\"41\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Finish with no wasted dips\",\"brief\":\"03010\",\"worn\":\"00000\",\"vats\":\"123\",\"loaded\":\"0\",\"dyed\":\"0\",\"wasted\":\"0\",\"dips\":\"15\",\"blocked\":\"0\",\"kitefree\":\"1\",\"selvat\":\"1\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:3,ovl:false\"}"
+  },
+  {
+    "name": "endless wave 1 won by autoplay",
+    "ok": true,
+    "detail": "score=838 wave=1"
+  },
+  {
+    "name": "NEXT CLIENT starts endless wave 2",
+    "ok": true,
+    "detail": "wave=2"
+  },
+  {
+    "name": "endless NEXT CLIENT interstitial pauses then resumes",
+    "ok": true,
+    "detail": "sawPause=true unpaused=true"
+  },
+  {
+    "name": "pause key pauses in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"score\":\"0\",\"delivered\":\"0\",\"threshold\":\"540\",\"time\":\"44\",\"paused\":\"1\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Every color exact\",\"brief\":\"00301\",\"worn\":\"00000\",\"vats\":\"123\",\"loaded\":\"0\",\"dyed\":\"0\",\"wasted\":\"0\",\"dips\":\"15\",\"blocked\":\"0\",\"kitefree\":\"1\",\"selvat\":\"1\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"1\",\"endp\":\"-\",\"dbg\":\"hit:51,ovl:true\"}"
+  },
+  {
+    "name": "pause key resumes in endless",
+    "ok": true,
+    "detail": "{\"screen\":\"play\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"2\",\"score\":\"0\",\"delivered\":\"0\",\"threshold\":\"540\",\"time\":\"42\",\"paused\":\"0\",\"muted\":\"1\",\"auto\":\"0\",\"mission\":\"Every color exact\",\"brief\":\"00301\",\"worn\":\"00000\",\"vats\":\"123\",\"loaded\":\"0\",\"dyed\":\"0\",\"wasted\":\"0\",\"dips\":\"15\",\"blocked\":\"0\",\"kitefree\":\"1\",\"selvat\":\"1\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:51,ovl:true\"}"
+  },
+  {
+    "name": "mute toggle flips muted state in endless",
+    "ok": true,
+    "detail": "muted 1 -> 0"
+  },
+  {
+    "name": "endless run ends after 3 failed waves (3 fails)",
+    "ok": true,
+    "detail": "fails=3 screen=lose"
+  },
+  {
+    "name": "run-over NEW RUN restarts endless at wave 1",
+    "ok": true,
+    "detail": "screen=play wave=1"
+  },
+  {
+    "name": "back to title after endless",
+    "ok": true,
+    "detail": "{\"screen\":\"title\",\"level\":\"1\",\"endless\":\"1\",\"wave\":\"1\",\"score\":\"0\",\"delivered\":\"0\",\"threshold\":\"520\",\"time\":\"41\",\"paused\":\"0\",\"muted\":\"0\",\"auto\":\"0\",\"mission\":\"Finish with no wasted dips\",\"brief\":\"03010\",\"worn\":\"00000\",\"vats\":\"123\",\"loaded\":\"0\",\"dyed\":\"0\",\"wasted\":\"0\",\"dips\":\"15\",\"blocked\":\"0\",\"kitefree\":\"1\",\"selvat\":\"1\",\"over\":\"0\",\"won\":\"0\",\"stars\":\"0\",\"missionok\":\"0\",\"ovl\":\"0\",\"endp\":\"-\",\"dbg\":\"hit:1,ovl:false\"}"
+  },
+  {
+    "name": "save/load: title returns after reload with persisted muted state",
+    "ok": true,
+    "detail": "screen=title muted 1 -> 1"
+  },
+  {
+    "name": "GamePix loaded() reported again after reload",
+    "ok": true,
+    "detail": "flag=1"
+  },
+  {
+    "name": "no page/console errors (excluding GamePix SDK network noise)",
+    "ok": true,
+    "detail": ""
+  }
+]
